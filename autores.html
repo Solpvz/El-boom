@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Autores Destacados</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            background: #f2e9e4;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        nav {
+            background: #333;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            margin-right: 20px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .titulo-banda {
+            background: #d5c0a8;
+            padding: 40px;
+            text-align: center;
+            font-size: 45px;
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 3px;
+        }
+
+        .contenedor-autores {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin: 40px;
+            flex-wrap: wrap;
+        }
+
+        .autor {
+            width: 250px;
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .autor img {
+            width: 100%;
+            border: 12px solid #8b5e3c;
+            border-radius: 4px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .nombre {
+            font-size: 22px;
+            font-weight: 600;
+            margin-top: 15px;
+        }
+
+        .fechas {
+            font-size: 15px;
+            margin-bottom: 10px;
+        }
+
+        .descripcion {
+            font-family: 'Poppins', sans-serif;
+            font-size: 13px;
+            text-align: justify;
+            padding: 0 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="autores.html">Autores</a>
+        <a href="caracteristicas.html">Características</a>
+        <a href="obras.html">Obras</a>
+    </nav>
+
+    <div class="titulo-banda">AUTORES DESTACADOS</div>
+
+    <div class="contenedor-autores">
+
+        <!-- AUTOR 1 -->
+        <div class="autor">
+            <img src="cortazar.jpg" alt="Julio Cortázar">
+            <div class="nombre">Julio Cortázar</div>
+            <div class="fechas">(1914-1984)</div>
+            <div class="descripcion">
+                Escritor, intelectual y traductor argentino, considerado una figura central del "Boom Latinoamericano" y maestro del cuento moderno. Su obra se caracteriza por una profunda experimentación con la narrativa y la fusión de lo real con lo fantástico. 
+            </div>
+        </div>
+
+        <!-- AUTOR 2 -->
+        <div class="autor">
+            <img src="carlos_fuentes.jpg" alt="Carlos Fuentes">
+            <div class="nombre">Carlos Fuentes</div>
+            <div class="fechas">(1928-2012)</div>
+            <div class="descripcion">
+                Escritor y diplomático mexicano, figura central del "Boom latinoamericano". Su obra, reconocida por explorar la identidad mexicana, la historia y la problemática social, es un referente indispensable de la literatura en español del siglo XX. 
+            </div>
+        </div>
+
+        <!-- AUTOR 3 -->
+        <div class="autor">
+            <img src="vargas_llosa.jpg" alt="Mario Vargas Llosa">
+            <div class="nombre">Mario Vargas Llosa</div>
+            <div class="fechas">(1936- )</div>
+            <div class="descripcion">
+                Novelista, ensayista y periodista peruano-español, y una figura central de la literatura latinoamericana contemporánea. Es ampliamente considerado uno de los escritores más importantes del siglo XX y fue galardonado con el Premio Nobel de Literatura en 2010. 
+            </div>
+        </div>
+
+        <!-- AUTOR 4 -->
+        <div class="autor">
+            <img src="garcia_marquez.jpg" alt="Gabriel García Márquez">
+            <div class="nombre">Gabriel García Márquez</div>
+            <div class="fechas">(1927-2014)</div>
+            <div class="descripcion">
+                Escritor colombiano y máximo representante del realismo mágico.
+                Autor de “Cien años de soledad”.
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
